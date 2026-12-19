@@ -1,0 +1,63 @@
+post v2.1
+auto local save????
+shift sidebar to top
+no shift hold to draw st line, highlighter st line tool makes opacity 100%, circle center draw not set,
+start bg should match rgb 18 19 22, fill bucket icon change, text box customization with color, font.
+double click bg icon should collapse it. trackpad scroll right triggers previous page in browser. after selection, show it in its lasso form, not a rectangle. pdf integration missing.
+submenu ghost overlay
+no delete after selection
+ctrl a select all?
+dotted st line, shift selection
+color picker doesn't work
+UI search ai
+circle adjust
+shape detect
+file integrate
+rotate selection
+default color
+default brush size
+
+
+
+
+
+
+
+
+v3--
+
+
+fit to page issue, arrow snap error, highlighter crash, bg color, circle size selection, rectangle generally detects as circle, selection fill not working, picture paste critical error, no color swatch, text box drag makes windows ink detection text detection lines,
+
+
+
+
+
+v3.1--
+
+
+
+start top gap, color wheel?
+
+paste picture== first paste dissparears as soon as i click away, second paste makes both reappear, clicking away makes second paste disappear and first paste stay. selecting first paste makes both reappear. clicking away retains the one not clicked and makes the one clicked disappear. 
+
+
+clicking away after shape recognision makes active tool select tool and not brush tool. 
+
+
+
+v3.2--
+rectangle vector na ken 
+send to back
+add height remains on reload, someway to reset?
+zoom button should chase
+color picker not picking anything
+
+add page and fit ot page
+
+
+
+v4--
+
+fit to page problem
+zoom button chasing out
