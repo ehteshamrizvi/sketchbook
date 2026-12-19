@@ -1,1 +1,28 @@
-<meta http-equiv="refresh" content="0;url=v4.8-gamma.html">
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sketchbook: versions</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:36px;background:#f4f1e8;color:#111;font-family:Arial,sans-serif}
+img{width:64px;height:64px;border:2px solid #111;box-shadow:4px 4px 0 #111}
+h1{font-family:Georgia,serif;font-size:52px;margin:14px 0 4px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:26px 0}
+main a{background:#fff;color:#111;text-decoration:none;border:2px solid #111;box-shadow:4px 4px 0 #111;padding:16px;font-family:monospace}
+main a:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #c96f2e}
+main a:first-child{background:#eda83a}
+b{float:right}
+</style>
+<img src="icon.png" alt="">
+<h1>Sketchbook</h1>
+<p>Every version, newest first.</p>
+<main id="list"></main>
+<a href="editors-note.txt">Editor's note</a>
+<script>
+const v=[
+"v4.9-gamma","v4.8-gamma","v4.8-beta","v4.8","v4.7","v4.6","v4.5","v4.4","v4.3","v4.2","v4.1","v4.0",
+"v3.2-gamma","v3.2-beta","v3.2","v3.1","v3.0",
+"v2.1","v2.0","v1"];
+list.innerHTML=v.map((x,i)=>`<a href="${x}.html">${x}${i?"":"<b>latest</b>"}</a>`).join("");
+</script>
